@@ -11,8 +11,33 @@ const projects = [
         imageAlt: "ShopFlow admin dashboard with sales totals, stock alerts, and recent transactions",
         imageCaption: "The ShopFlow admin dashboard",
         tech: ["React", "JavaScript", "Tailwind CSS", "Supabase", "Vite", "jsPDF"],
-        liveLink: "https://demo-sales-beta.vercel.app/admin",
+        liveLink: "https://dezway-shopflow.vercel.app/",
         githubLink: "https://github.com/hafilmuz/demo-sales",
+        overview: "ShopFlow is a browser-based app for small retail counters. It gives staff one place to bill weighed or packaged items, handle returns, and review the day’s sales.",
+        highlights: [
+            {
+                title: "Counter billing",
+                description: "Add weighed or packaged items, choose Cash, UPI, or Card, and complete the bill from the counter."
+            },
+            {
+                title: "Flexible returns",
+                description: "Return individual items or a full sale. ShopFlow restores the returned quantities automatically."
+            },
+            {
+                title: "Daily reports",
+                description: "Review sales totals and the payment breakdown, then export the day’s report as a PDF."
+            }
+        ],
+        visuals: [
+            {
+                image: "projectImages/shopflow-dashboard-actions.png",
+                imageWidth: 1536,
+                imageHeight: 250,
+                imageAlt: "ShopFlow dashboard with shortcuts to record a sale, manage products, and update stock beside stock alerts",
+                imageCaption: "ShopFlow dashboard with quick actions for the retail counter"
+            }
+        ],
+
         features: [
             "Mobile-Friendly Counter Billing System",
             "Product Management with Categories",

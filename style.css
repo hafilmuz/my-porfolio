@@ -304,6 +304,28 @@ img { display: block; max-width: 100%; height: auto; }
 .empty-state p { margin-top: 1rem; color: var(--muted); }
 .empty-state .button { margin-top: 1.5rem; }
 
+.detail-image + .detail-image { margin-top: 1rem; }
+.feature-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    list-style: none;
+}
+.feature-cards li {
+    padding: clamp(1rem, 2.3vw, 1.7rem);
+    border: 1px solid var(--line);
+    border-radius: .65rem;
+    background: var(--surface);
+}
+.feature-cards h3 { font-size: clamp(1.25rem, 2vw, 1.75rem); letter-spacing: -.035em; }
+.feature-cards p { margin-top: .7rem; color: var(--muted); }
+.project-card:not(:has(.project-image)) { grid-template-columns: minmax(0, 1fr); }
+
+@media (max-width: 47rem) {
+    .feature-cards { grid-template-columns: minmax(0, 1fr); }
+}
+
+
 @media (hover: hover) {
     .button-primary:hover { background: #ff936f; }
     .button-outline:hover, .site-nav .nav-contact:hover { border-color: var(--accent); }
