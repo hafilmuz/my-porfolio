@@ -1,97 +1,93 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muzammil | Creative Developer</title>
-    <meta name="description" content="A premium showcase of my work and projects.">
+    <meta name="theme-color" content="#171715">
+    <meta name="description" content="Muzammil is a creative developer building fast, intuitive websites and web apps. Explore his work, including ShopFlow.">
+    <title>Muzammil — Creative Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=Space+Grotesk:wght@400..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="projects.js" defer></script>
+    <script src="script.js" defer></script>
 </head>
-
 <body>
-    <div class="noise-overlay"></div>
-
-    <header class="hero">
-        <nav class="glass-nav">
-            <div class="logo">Muzammil</div>
-            <!-- <ul class="nav-links">
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#projects">Work</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact" class="cta-link">Contact</a></li>
-            </ul> -->
-        </nav>
-
-        <div class="hero-content">
-            <h2 class="fade-in-up delay-1">Hello, I'm <span class="highlight">Muzammil</span></h2>
-            <h1 class="fade-in-up delay-2">Building Digital <br> <span class="gradient-text">Masterpieces</span></h1>
-            <p class="fade-in-up delay-3">Creative Developer focused on elegant and high-performance web solutions.</p>
-            <a href="#projects" class="btn-primary fade-in-up delay-4">View Projects</a>
-        </div>
-
-        <div class="scroll-indicator fade-in delay-5">
-            <span>Scroll</span>
-            <div class="mouse"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="hero">
+        <div class="wrap header-inner">
+            <a class="brand" href="#hero">
+                <span class="brand-mark" aria-hidden="true">M</span>
+                Muzammil
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="site-nav">
+                    <li><a href="#projects">Work</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <main>
-        <section id="projects" class="projects-section">
-            <div class="section-header fade-on-scroll">
-                <h2>Selected Works</h2>
-                <p>A curated list of my recent projects.</p>
+    <main id="main" tabindex="-1">
+        <section class="wrap hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow hero-kicker">Creative developer</p>
+                <h1 id="hero-title">I build for<br> the web<span class="accent">.</span></h1>
+                <p class="hero-description">I’m Muzammil. I make fast, intuitive websites and web apps.</p>
+                <a class="button button-primary" href="#projects">Explore my work <span class="arrow" aria-hidden="true">↓</span></a>
             </div>
-
-            <div class="projects-grid" id="projects-grid">
-                <!-- Projects will be injected here via JS -->
+            <div class="hero-art" aria-hidden="true">
+                <img src="projectImages/hero-sculpture.jpg" width="960" height="960" alt="" fetchpriority="high">
             </div>
         </section>
 
-        <!-- About Section (Simple placeholder for now, ensuring footer context) -->
-        <section id="about" class="about-section fade-on-scroll">
-            <div class="about-glass">
-                <h2>About Me</h2>
-                <p>I'm a passionate developer focused on creating smooth, interactive, and premium web experiences. I
-                    pay attention to the smallest details to deliver world-class products.</p>
+        <section id="projects" class="wrap work-section" aria-labelledby="work-title">
+            <div class="section-heading">
+                <h2 id="work-title">Selected work<span class="accent">.</span></h2>
+                <p>Web applications built around real workflows.</p>
+            </div>
+            <div class="projects-grid" id="projects-grid">
+                <noscript><p>ShopFlow is a retail sales and inventory app for small shops. <a class="text-link" href="https://demo-sales-beta.vercel.app/admin">Open the live demo</a> or <a class="text-link" href="https://github.com/hafilmuz/demo-sales">view the source code</a>.</p></noscript>
+            </div>
+        </section>
+
+        <section id="about" class="about-section" aria-labelledby="about-title">
+            <div class="wrap about-inner">
+                <div class="about-text">
+                    <p class="eyebrow">About me</p>
+                    <h2 id="about-title">Hi, I’m<br>Muzammil<span class="accent">.</span></h2>
+                    <div class="about-copy">
+                        <p>I’m a creative developer who cares about how the web feels to use. I focus on responsive interfaces, smooth interactions, and performance.</p>
+                        <p>With ShopFlow, I brought billing, stock management, and sales reporting into one app for small shops.</p>
+                        <a class="text-link" href="#contact">Get in touch <span class="arrow" aria-hidden="true">↘</span></a>
+                    </div>
+                </div>
+                <div class="about-portrait">
+                    <img src="Muzammil.jpeg" width="1280" height="853" alt="Portrait of Muzammil" loading="lazy" decoding="async">
+                </div>
             </div>
         </section>
     </main>
 
-    <footer class="glass-footer">
-        <div class="footer-content">
-            <div class="footer-brand">
-                <h3>Muzammil</h3>
-                <p>Crafting the future, one pixel at a time.</p>
-            </div>
-            <div class="footer-links">
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="#hero">Home</a></li>
-                    <li><a href="#projects">Work</a></li>
-                    <li><a href="#about">About</a></li>
+    <footer class="site-footer" id="contact">
+        <div class="wrap">
+            <div class="footer-main">
+                <h2>Let’s connect<span class="accent">.</span></h2>
+                <ul class="social-links" aria-label="Contact links">
+                    <li><a href="https://wa.me/918111858488" target="_blank" rel="noopener">WhatsApp <span class="arrow" aria-hidden="true">&#8599;</span></a></li>
+                    <li><a href="https://github.com/mohamed-muzamil123" target="_blank" rel="noopener">GitHub <span class="arrow" aria-hidden="true">↗</span></a></li>
+                    <li><a href="https://www.linkedin.com/in/hafiz-mohammed-muzammil-45469236a/" target="_blank" rel="noopener">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a></li>
+                    <li><a href="https://www.instagram.com/muz30_2/" target="_blank" rel="noopener">Instagram <span class="arrow" aria-hidden="true">↗</span></a></li>
                 </ul>
             </div>
-            <div class="footer-social">
-                <h4>Connect</h4>
-                <div class="social-icons">
-                    <a href="https://github.com/mohamed-muzamil123" target="_blank" rel="noopener">GitHub</a>
-                    <a href="https://www.linkedin.com/in/hafiz-mohammed-muzammil-45469236a/" target="_blank"
-                        rel="noopener">LinkedIn</a>
-                    <a href="https://www.instagram.com/muz30_2/" target="_blank" rel="noopener">Instagram</a>
-                </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Muzammil</p>
+                <a class="text-link" href="#hero">Back to top <span class="arrow" aria-hidden="true">↑</span></a>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 Muzammil. All rights reserved.</p>
-        </div>
     </footer>
-
-    <script src="projects.js"></script>
-    <script src="script.js"></script>
 </body>
-
 </html>
